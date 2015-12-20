@@ -1,4 +1,4 @@
-# Welcome to the RiskBazaar wiki!
+# RiskBazaar Wiki
 
 ## Introduction
 
